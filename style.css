@@ -1,0 +1,70 @@
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.contenedor {
+  background-color: white;
+  width: 40%;              /* 🔹 antes 60%, ahora más pequeño */
+  padding: 20px;           /* 🔹 menos espacio interno */
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: background-color 0.3s, color 0.3s;
+   margin-top: 100px;   /* 🔹 separa el recuadro del borde superior */
+
+}
+
+
+a {
+  color: black;
+  background-color: #dddddd;
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+button {
+  background-color: #fff78e;
+  padding: 10px;
+  width: 40%;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+input {
+  padding: 10px;
+  width: 40%;
+  margin-top: 5px;
+}
+
+/* Tema oscuro (activado con JS) */
+.dark {
+  background-color: #222;
+  color: white;
+}
+
+.dark header {
+  background-color: #555;
+}
+
+.dark a {
+  background-color: #444;
+  color: white;
+}
